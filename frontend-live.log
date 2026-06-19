@@ -1,0 +1,32 @@
+   ▲ Next.js 15.1.4
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 7.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 10.6s (634 modules)
+ GET / 200 in 13143ms
+ ✓ Compiled in 4s (620 modules)
+ GET / 200 in 1512ms
+ GET / 200 in 450ms
+ GET / 200 in 1376ms
+ GET / 200 in 7847ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 5.6s (624 modules)
+ GET /_next/static/chunks/app-pages-internals.js 404 in 4078ms
+ GET /_next/static/chunks/webpack.js?v=1779875332307 404 in 6846ms
+ GET /_next/static/chunks/app/page.js 404 in 4084ms
+ GET /_next/static/css/app/layout.css?v=1779875332307 404 in 7087ms
+ GET /_next/static/chunks/main-app.js?v=1779875332307 404 in 4121ms
+ GET / 200 in 52162ms
+ GET / 200 in 9473ms
+ GET /_next/static/css/app/layout.css?v=1779875460480 404 in 1116ms
+ GET /_next/static/css/app/layout.css?v=1779875460426 404 in 1136ms
+ GET /_next/static/chunks/app/page.js 404 in 830ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 838ms
+ GET /_next/static/chunks/main-app.js?v=1779875460426 404 in 843ms
+ GET /_next/static/chunks/main-app.js?v=1779875460480 404 in 1037ms
+ GET /_next/static/chunks/app/page.js 404 in 133ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 143ms
+ GET / 200 in 793ms

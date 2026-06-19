@@ -1,0 +1,10 @@
+data/processed/*.sqlite3
+data/processed/*.db
+data/imports/*
+data/raw/
+*.log
+*.err.log
+__pycache__/
+*.pyc
+node_modules/
+.next/
